@@ -1,0 +1,10 @@
+# Entorno virtual
+.venv/
+__pycache__/
+*.pyc
+
+# Datos descargados (se regeneran con descargar_datos.py)
+data/*.csv
+
+# HTML exportado del notebook (GitHub renderiza el .ipynb directamente; regenerable con nbconvert)
+notebook_mundial_2026.html
