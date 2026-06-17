@@ -15,7 +15,7 @@ Mundial 2026.
 
 1. **Descarga** tres datasets reales desde el repositorio público de Mart Jürisoo
    (resultados, goleadores y definiciones por penales).
-2. **Limpia y separa** los **49.409 partidos jugados** de los **68 fixtures futuros**
+2. **Limpia y separa** los **49.425 partidos jugados** de los **52 fixtures futuros**
    del Mundial 2026 (que vienen en el dataset con el marcador en `NA`).
 3. **Análisis histórico:**
    - Top 15 selecciones por *win-rate* (mínimo 100 partidos).
@@ -40,7 +40,7 @@ código bien narradas en español, que cubren intro, carga/limpieza, EDA con mú
 librerías, ventaja de localía, foco Mundial, el modelo Elo y conclusiones.
 
 - **Notebook ejecutado (con outputs y gráficos embebidos):** `notebook_mundial_2026.ipynb`
-- **Versión HTML para leer sin Jupyter:** `notebook_mundial_2026.html`
+- **Versión HTML para leer sin Jupyter:** `notebook_mundial_2026.html` *(no se versiona; se genera a demanda con el comando de abajo)*
 - **Gráficos interactivos (plotly, HTML autónomo) en `graficos/`:**
   - `04_goles_por_decada_interactivo.html`
   - `05_favoritos_elo_2026_interactivo.html`
@@ -96,9 +96,9 @@ Los gráficos quedan en `graficos/`:
 Encabezan curiosidades de microestados (Jersey, Guernsey, Tahití) que juegan casi siempre
 contra rivales muy débiles. Entre las **potencias reales**:
 
-- **Brasil** lidera con **63,5%** de victorias (672V-216E-171D en 1.059 partidos).
-- **España** **58,9%** · **Alemania** **58,1%** · **Inglaterra** **57,3%**.
-- **Argentina** **55,4%** (592V-257E-220D en 1.069 partidos).
+- **Brasil** lidera con **63,4%** de victorias (672V-217E-171D en 1.060 partidos).
+- **España** **58,8%** · **Alemania** **58,1%** · **Inglaterra** **57,3%**.
+- **Argentina** **55,4%** (593V-257E-220D en 1.070 partidos).
 - Completan el top: Corea del Sur (53,5%), Italia (53,4%), Croacia (52,8%), Países Bajos (51,5%).
 
 ### ⚽ El fútbol mete cada vez menos goles
@@ -115,19 +115,20 @@ Sobre **36.350 partidos NO neutrales**:
 
 - Gana el **LOCAL: 50,7%** · Empate: 22,9% · Gana el visitante: **26,4%**.
 
-Como control, en **13.059 partidos en cancha neutral** la diferencia se achica fuerte
+Como control, en **13.075 partidos en cancha neutral** la diferencia se achica fuerte
 (44,2% vs 33,4%), lo que confirma que **~6-7 puntos porcentuales** de la ventaja del local
 se explican por jugar en casa.
 
-### 🌍 Quién rinde de verdad en el Mundial (fases finales, 968 partidos)
+### 🌍 Quién rinde de verdad en el Mundial (fases finales, 984 partidos)
 
 Por win-rate en Copas del Mundo (mín. 20 partidos):
 
-1. **Brasil — 66,7%** (76V-19E-19D)
-2. **Alemania — 60,7%** (68V-21E-23D)
-3. Países Bajos — 54,5%
-4. Italia — 54,2%
-5. **Francia — 53,4%** · **Argentina — 53,4%**
+1. **Brasil — 66,1%** (76V-20E-19D)
+2. **Alemania — 61,1%** (69V-21E-23D)
+3. Italia — 54,2%
+4. **Francia — 54,1%**
+5. **Argentina — 53,9%**
+6. Países Bajos — 53,6%
 
 ### 🔮 Favoritos del Mundial 2026 según Elo (modelo educativo)
 
@@ -136,16 +137,16 @@ historia cronológicamente:
 
 | # | Selección | Elo |
 |---|-----------|-----|
-| 1 | Argentina | 2166 |
-| 2 | España | 2160 |
-| 3 | Francia | 2091 |
-| 4 | Brasil | 2070 |
+| 1 | Argentina | 2176 |
+| 2 | España | 2146 |
+| 3 | Francia | 2102 |
+| 4 | Brasil | 2066 |
 | 5 | Colombia | 2046 |
 | 6 | Portugal | 2040 |
 | 7 | Inglaterra | 2039 |
-| 8 | Alemania | 2011 |
+| 8 | Alemania | 2015 |
 | 9 | Países Bajos | 1998 |
-| 10 | Japón | 1990 |
+| 10 | Japón | 1991 |
 
 ---
 
@@ -171,7 +172,7 @@ mundial-2026/
 ├── descargar_datos.py            # descarga los 3 CSV a data/
 ├── analisis.py                   # análisis completo + generación de gráficos
 ├── notebook_mundial_2026.ipynb   # caso de estudio narrado (ejecutado, con outputs)
-├── notebook_mundial_2026.html    # export HTML del notebook
+├── notebook_mundial_2026.html    # export HTML del notebook (generado a demanda, no versionado)
 ├── requirements.txt
 ├── README.md
 ├── data/                         # CSV descargados (results, goalscorers, shootouts)
